@@ -3,7 +3,17 @@
 Army builder y compañero de partida para **Dropzone Commander 3.ª edición**, para Android. Funciona sin conexión y
 sin cuentas, con las 6 facciones.
 
-Herramienta de fans, **no oficial**. Dropzone Commander, sus reglas, perfiles e imágenes son © TTCombat.
+> **Aviso.** DZC Companion es una aplicación **gratuita** hecha por fans, **sin afiliación con TTCombat** ni
+> respaldada por ella. Dropzone Commander, sus reglas, perfiles, nombres e imágenes son propiedad de TTCombat.
+>
+> **Notice.** DZC Companion is a **free** fan-made app, **not affiliated with or endorsed by TTCombat**.
+> Dropzone Commander, its rules, profiles, names and images are property of TTCombat.
+
+## Versión web
+
+Sin instalar nada: **[mikesnow.github.io/dzc-companion-releases](https://mikesnow.github.io/dzc-companion-releases/)**.
+Es la misma app; lo que necesita el móvil o el PC (partida en dos móviles por wifi, comprobar la web de TTCombat)
+solo está en la versión Android. Se actualiza sola con cada versión y con los datos nuevos.
 
 ## Descargar
 

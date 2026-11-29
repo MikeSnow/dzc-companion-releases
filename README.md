@@ -17,10 +17,10 @@ de archivos con el que lo abras.
 
 ## Actualizar
 
-En la app: **Datos › Buscar actualizaciones**. Instala los datos del juego nuevos (cuando TTCombat cambia sus PDF)
-sin reinstalar, y si hay una versión más reciente de la app la descarga; se instala encima sin perder listas,
-colección ni partidas. También funciona con [Obtainium](https://github.com/ImranR98/Obtainium) apuntando a
-este repositorio.
+La app lo mira sola cada vez que se abre (y en **Datos › Buscar actualizaciones**): instala los datos del juego
+nuevos (cuando TTCombat cambia sus PDF) sin reinstalar, y si hay una versión más reciente de la app avisa para
+descargarla; se instala encima sin perder listas, colección ni partidas. También funciona con
+[Obtainium](https://github.com/ImranR98/Obtainium) apuntando a este repositorio.
 
 ## Qué hace
 
@@ -28,5 +28,6 @@ este repositorio.
 - Reglamento completo, escenarios y FAQ en español, con el original en inglés a un toque.
 - Mi colección: qué miniaturas tienes y cuáles faltan para cada lista.
 - Modo partida: despliegue según el escenario, rondas, activaciones, daños, VP/KP, fichas, y partida en dos móviles.
+- Suplemento Fauna opcional (se activa en Datos › Opciones): sus reglas, escenarios y criaturas.
 
 Este repositorio solo contiene las versiones publicadas y los datos del juego (`datos/`); el código no es público.
